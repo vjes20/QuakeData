@@ -1,0 +1,32 @@
+{
+  "hubs": [
+    {
+      "name": "Central Regional Trauma Center",
+      "region": "Southeast Asia / Pacific Sector",
+      "status": "critical",
+      "capacity": "14% Beds Available",
+      "resources": ["Emergency Surgery", "Blood Bank: Low", "Trauma Units"]
+    },
+    {
+      "name": "Metropolitan Emergency Command Post",
+      "region": "North American Grid",
+      "status": "operational",
+      "capacity": "88% Operational",
+      "resources": ["Dispatch Active", "Heavy Rescue Units", "Backup Generators"]
+    },
+    {
+      "name": "Coastal Relief & Triage Outpost",
+      "region": "Pacific Basin",
+      "status": "warning",
+      "capacity": "45% Capacity Reached",
+      "resources": ["Mobile Medical Triage", "Potable Water Supply", "Communications Relay"]
+    },
+    {
+      "name": "Sector 4 Field Hospital",
+      "region": "Global Response Network",
+      "status": "critical",
+      "capacity": "Over Capacity",
+      "resources": ["Burn Units", "Emergency Oxygen", "Field Surgeons"]
+    }
+  ]
+}

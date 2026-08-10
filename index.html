@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>QuakeData - Crisis Seismic Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="body-element">
+    <header>
+        <h1>QuakeData</h1>
+        <div class="toggle-box">
+            <label style="font-size: 11px; margin-right: 5px;">LOW BANDWIDTH</label>
+            <button id="bandwidth-toggle" onclick="toggleLowBandwidth()">ON</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Live Earthquake Feed Table -->
+        <h2>LIVE SEISMIC ACTIVITY</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>TIME / EPICENTER</th>
+                    <th>MAG</th>
+                    <th>DEPTH</th>
+                </tr>
+            </thead>
+            <tbody id="quake-table-body">
+                <tr><td colspan="3">Connecting to live USGS feed...</td></tr>
+            </tbody>
+        </table>
+
+        <!-- Emergency Infrastructure Status Section -->
+        <div class="status-section">
+            <h2>EMERGENCY HUBS & FACILITY STATUS</h2>
+            <p><small>Select a relief center below to inspect operational capacity and available medical units.</small></p>
+            <ul id="status-list">
+                <li>Loading emergency infrastructure...</li>
+            </ul>
+            
+            <!-- Hub Detail Drawer -->
+            <div id="facility-drawer" style="display:none;">
+                <h4 id="drawer-title" style="margin-top:0;">Hub Telemetry</h4>
+                <div id="drawer-content">Select a hub above.</div>
+            </div>
+        </div>
+
+        <!-- Action Card: Export Data Engine -->
+        <div class="action-card">
+            <span class="card-title">EXPORT DATA ENGINE</span>
+            <div class="action-row">
+                <select id="data-format">
+                    <option value="json">Format: JSON</option>
+                    <option value="text">Format: DEV / CSV</option>
+                </select>
+                <button class="action-btn" onclick="copyRawData()">COPY TO CLIPBOARD <span id="copy-check">✓</span></button>
+            </div>
+        </div>
+
+        <!-- Share Section -->
+        <div class="share-section">
+            <h3>SHARE BULLETINS :</h3>
+            <button onclick="shareWhatsApp()">WhatsApp</button>
+            <button onclick="shareTelegram()">Telegram</button>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

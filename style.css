@@ -1,0 +1,163 @@
+body {
+    font-family: monospace;
+    background: #f4f4f4;
+    color: #111;
+    max-width: 650px;
+    margin: 3rem auto;
+    padding: 2rem;
+    border: 3px solid #111;
+    box-shadow: 6px 6px 0px #111;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #111;
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1.5rem;
+    background: #fff;
+}
+
+th, td {
+    border: 2px solid #111;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #111;
+    color: #fff;
+}
+
+#quake-table-body tr {
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+#quake-table-body tr:hover {
+    background: #eaeaea;
+}
+
+/* Action Card Container */
+.action-card {
+    border: 2px solid #111;
+    background: #fff;
+    padding: 1.2rem;
+    margin-top: 1.5rem;
+    box-shadow: 4px 4px 0px #111;
+}
+
+.card-title {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 0.8rem;
+    color: #666;
+}
+
+.action-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+select, button {
+    padding: 10px 14px;
+    font-family: monospace;
+    font-weight: bold;
+    border: 2px solid #111;
+    background: #fff;
+    cursor: pointer;
+}
+
+select {
+    flex: 1;
+    min-width: 140px;
+}
+
+.action-btn {
+    flex: 2;
+    background: #111;
+    color: #fff;
+}
+
+.action-btn:active {
+    background: #333;
+}
+
+.share-section, .status-section {
+    margin-top: 2rem;
+    border-top: 2px dashed #111;
+    padding-top: 1.2rem;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+#status-list li {
+    cursor: pointer;
+    padding: 8px;
+    border: 1px solid transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    border: 1px solid #111;
+    margin-bottom: 5px;
+}
+
+#status-list li:hover {
+    background: #eaeaea;
+}
+
+.dot {
+    height: 12px;
+    width: 12px;
+    display: inline-block;
+    border: 2px solid #111;
+    margin-right: 6px;
+}
+.dot.critical { background-color: #ff4d4d; }
+.dot.warning { background-color: #ffcc00; }
+.dot.operational { background-color: #4caf50; }
+
+#facility-drawer {
+    border: 2px solid #111;
+    padding: 1rem;
+    margin-top: 1rem;
+    background: #fff;
+    font-size: 0.9rem;
+    box-shadow: 3px 3px 0px #111;
+}
+
+#facility-drawer ul {
+    margin-top: 0.5rem;
+    padding-left: 1rem;
+    list-style: disc;
+}
+
+/* Low Bandwidth Mode */
+body.low-bandwidth {
+    background: #fff !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    border: 1px solid #000;
+}
+body.low-bandwidth .action-card,
+body.low-bandwidth #facility-drawer {
+    box-shadow: none !important;
+}
+body.low-bandwidth * {
+    box-shadow: none !important;
+    background-image: none !important;
+}
